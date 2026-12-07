@@ -9,3 +9,6 @@ src/generes/
 .vitest/
 sources/
 atelier/
+
+# Fichiers macOS
+.DS_Store
